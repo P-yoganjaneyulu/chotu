@@ -1,0 +1,219 @@
+package com.chotu.ui.components
+
+import android.os.Build
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.blur
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import com.chotu.ui.foundation.ChotuColors
+import com.chotu.ui.foundation.ChotuShape
+import com.chotu.ui.foundation.ChotuSpacing
+
+/**
+ * GlassSurface - Liquid Glass Container
+ * 
+ * Implements frosted glass effect with API-level appropriate rendering:
+ * - API 31+: RenderEffect blur for true glass effect
+ * - API 26-30: Semi-transparent overlay with "Refraction Border" simulation
+ * 
+ * The "Refraction Border" technique:
+ * - 1dp stroke on top and left edges only
+ * - Uses CHOTU_SAFFRON at 15% opacity to simulate light catching the glass edge
+ * - Creates depth illusion without requiring native blur support
+ * 
+ * Based on UI.md v3.0 specifications
+ */
+
+@Composable
+fun GlassSurface(
+    modifier: Modifier = Modifier,
+    blurRadius: Dp = 20.dp, // 20dp subtle, 40dp heavy
+    fillAlpha: Float = 0.08f,
+    borderAlpha: Float = 0.15f,
+    cornerRadius: Dp = 20.dp,
+    shape: Shape = ChotuShape.Medium,
+    content: @Composable BoxScope.() -> Unit
+) {
+    Box(
+        modifier = modifier
+            .clip(shape)
+            .then(
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S_V2) {
+                    // API 31+ (Android 12L+): True blur with RenderEffect
+                    Modifier.blur(blurRadius)
+                } else {
+                    // API 26-30: No blur modifier, use overlay simulation instead
+                    Modifier
+                }
+            )
+            .background(
+                color = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S_V2) {
+                    // API 31+: Use actual glass tint with alpha
+                    ChotuColors.GlassFill.copy(alpha = fillAlpha)
+                } else {
+                    // API 26-30: Simulate glass with darker tint
+                    ChotuColors.SURFACE_CLAY.copy(alpha = 0.8f)
+                }
+            )
+            .then(
+                // ✨ CRITICAL: "Refraction Border" for API 26-30
+                // This creates the glass edge effect
+                if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S_V2) {
+                    Modifier.border(
+                        width = 1.dp,
+                        brush = Brush.linearGradient(
+                            colors = listOf(
+                                Color.White.copy(alpha = borderAlpha), // Top-left (light source)
+                                Color.White.copy(alpha = borderAlpha * 0.6f), // Sides
+                                Color.White.copy(alpha = borderAlpha * 0.6f), // Bottom
+                                Color.White.copy(alpha = borderAlpha * 0.6f) // Right
+                            ),
+                            start = Offset(0f, 0f), // Top-left
+                            end = Offset(Float.POSITIVE_INFINITY, Float.POSITIVE_INFINITY) // Bottom-right
+                        ),
+                        shape = shape
+                    )
+                } else {
+                    // API 31+: Subtle white border for glass edge
+                    Modifier.border(
+                        width = 1.dp,
+                        color = Color.White.copy(alpha = borderAlpha * 0.5f),
+                        shape = shape
+                    )
+                }
+            )
+    ) {
+        // Content layer
+        content()
+        
+        // ✨ API 26-30: Additional refraction highlight on top/left edges only
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S_V2) {
+            // Top edge highlight (simulates light hitting top edge)
+            Box(
+                modifier = Modifier
+                    .matchParentSize()
+                    .clip(shape)
+                    .background(
+                        brush = Brush.verticalGradient(
+                            colors = listOf(
+                                ChotuColors.CHOTU_SAFFRON.copy(alpha = 0.15f), // Top edge
+                                Color.Transparent, // Fade out after 1dp
+                                Color.Transparent
+                            ),
+                            startY = 0f,
+                            endY = 2.dp.value
+                        )
+                    )
+            )
+            
+            // Left edge highlight (simulates light hitting left edge)
+            Box(
+                modifier = Modifier
+                    .matchParentSize()
+                    .clip(shape)
+                    .background(
+                        brush = Brush.horizontalGradient(
+                            colors = listOf(
+                                ChotuColors.CHOTU_SAFFRON.copy(alpha = 0.15f), // Left edge
+                                Color.Transparent, // Fade out after 1dp
+                                Color.Transparent
+                            ),
+                            startX = 0f,
+                            endX = 2.dp.value
+                        )
+                    )
+            )
+        }
+    }
+
+/**
+ * Simplified GlassSurface with preset configurations
+ */
+@Composable
+fun GlassSurfacePreset(
+    modifier: Modifier = Modifier,
+    preset: GlassPreset = GlassPreset.Standard,
+    content: @Composable BoxScope.() -> Unit
+) {
+    val blurRadius = when (preset) {
+        GlassPreset.Subtle -> 10.dp
+        GlassPreset.Standard -> 20.dp
+        GlassPreset.Heavy -> 40.dp
+        GlassPreset.Card -> 15.dp
+    }
+    
+    val fillAlpha = when (preset) {
+        GlassPreset.Subtle -> 0.05f
+        GlassPreset.Standard -> 0.08f
+        GlassPreset.Heavy -> 0.12f
+        GlassPreset.Card -> 0.06f
+    }
+    
+    val borderAlpha = when (preset) {
+        GlassPreset.Subtle -> 0.1f
+        GlassPreset.Standard -> 0.15f
+        GlassPreset.Heavy -> 0.2f
+        GlassPreset.Card -> 0.12f
+    }
+    
+    val presetCornerRadius = when (preset) {
+        GlassPreset.Subtle -> 12.dp
+        GlassPreset.Standard -> 20.dp
+        GlassPreset.Heavy -> 28.dp
+        GlassPreset.Card -> 20.dp
+    }
+    
+    GlassSurface(
+        modifier = modifier,
+        blurRadius = blurRadius,
+        fillAlpha = fillAlpha,
+        borderAlpha = borderAlpha,
+        cornerRadius = presetCornerRadius,
+        content = content
+    )
+}
+
+enum class GlassPreset {
+    Subtle,      // Light glass effect for chips, small overlays
+    Standard,    // Default for most surfaces
+    Heavy,       // Strong glass for modals, bottom sheets
+    Card         // Medium glass for cards
+}
+
+//@Preview
+//@Composable
+//fun GlassSurfacePreview() {
+//    Box(
+//        modifier = Modifier
+//            .fillMaxWidth()
+//            .padding(16.dp)
+//            .background(ChotuColors.SURFACE_VOID)
+//    ) {
+//        GlassSurface(
+//            modifier = Modifier.fillMaxWidth(),
+//            cornerRadius = 20.dp
+//        ) {
+//            Text(
+//                text = "Glass Surface Content",
+//                color = ChotuColors.TEXT_PRIME,
+//                modifier = Modifier.padding(ChotuSpacing.LG)
+//            )
+//        }
+//    }
+//}
