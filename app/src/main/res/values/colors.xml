@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cream background color -->
+    <color name="cream">#FFFFFDD0</color>
+    
+    <!-- Surface void (dark background for splash) -->
+    <color name="surface_void">#FF0D1117</color>
+    
+    <!-- Chotu Design System Colors -->
+    <color name="deep_background">#FF0F0F1A</color>
+    <color name="surface_background">#FF16162A</color>
+    
+    <!-- Primary palette -->
+    <color name="saffron">#FFE8692A</color>
+    <color name="saffron_deep">#FFC4521A</color>
+    <color name="chotu_saffron_dark">#FFCC7A0E</color>
+    <color name="chotu_terracotta">#FFF06A37</color>
+    <color name="chotu_orange">#FFEE641C</color>
+    <color name="midnight_blue">#FF1A1B4B</color>
+    <color name="gold">#FFF4C842</color>
+    
+    <!-- Glass -->
+    <color name="glass_fill">#14FFFFFF</color>
+    <color name="glass_border">#26FFFFFF</color>
+    
+    <!-- Semantic -->
+    <color name="success">#FF4CAF82</color>
+    <color name="warning">#FFFFB347</color>
+    <color name="error">#FFE85A2A</color>
+    <color name="blocked">#FFFFA500</color>
+    
+    <!-- Text -->
+    <color name="text_primary">#FFF5F5F5</color>
+    <color name="text_secondary">#FF9999BB</color>
+    <color name="text_hint">#FF55556A</color>
+    
+    <!-- Chotu Launcher -->
+    <color name="ic_launcher_background">#E8692A</color>
+    <color name="primary">#E8692A</color>
+    <color name="primary_dark">#C4521A</color>
+    <color name="primary_light">#FFE89060</color>
+    <color name="secondary">#FFF4C842</color>
+    <color name="secondary_dark">#FFD69B52</color>
+    <color name="secondary_light">#FFF5CB94</color>
+    <color name="background_dark">#FF0F0F1A</color>
+    <color name="background_card">#FF16162A</color>
+    <color name="background_input">#FF2A2A2A</color>
+    
+    <!-- M3 tonal palette -->
+    <color name="primary_container">#FFFFE4B5</color>
+    <color name="primary_on_container">#FF2A1800</color>
+    <color name="secondary_container">#FFF0E0CA</color>
+    <color name="tertiary_container">#FFFFDBCF</color>
+    <color name="error_container">#FFFFDAD6</color>
+</resources>

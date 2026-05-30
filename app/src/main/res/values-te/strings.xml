@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">చోటు</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_description">చోటు పనుల్లో సహాయం చేయడానికి accessibility access అవసరం</string>
+    <string name="accessibility_service_description">చోటు పనుల్లో సహాయం చేయడానికి accessibility access అవసరం</string>
+
+    <!-- Welcome / Onboarding -->
+    <string name="welcome_title">నమస్కారం! నేను చోటు</string>
+    <string name="welcome_subtitle">మీ స్నేహపూర్వక సహాయకుడు</string>
+    <string name="welcome_cta">ప్రారంభించండి</string>
+    
+    <string name="onboarding_choose_language">మీ భాషను ఎంచుకోండి</string>
+    <string name="onboarding_continue">కొనసాగించండి</string>
+    
+    <string name="onboarding_promise_title">ఒక వాగ్దానం</string>
+    <string name="onboarding_promise_subtitle">నేను మీరడమైనది మాత్రమే చేస్తాను. ఎక్కువ కాదు.</string>
+    <string name="onboarding_promise_cta">నాకు అర్థమైనది</string>
+    
+    <string name="onboarding_set_assistant_title">చోటువను మీ సహాయకుడిగా అమర్చండి</string>
+    <string name="onboarding_set_assistant_cta">సెట్టింగులను తెరవండి</string>
+    <string name="onboarding_set_assistant_skip">ఇప్పటికీ వదలివేయండి</string>
+    
+    <string name="onboarding_first_task_title">మీ మొదటి పనిని ప్రయత్నించండి</string>
+    <string name="onboarding_first_task_cta">పనిని ప్రారంభించండి</string>
+
+    <!-- Main Screen -->
+    <string name="input_placeholder">నాకు ఏమి చేయాలి?</string>
+    <string name="voice_input">వాయిస్ input</string>
+    <string name="keyboard_input">కీబోర్డ్ input</string>
+
+    <!-- Status Messages -->
+    <string name="status_idle">సహాయం చేయడానికి готов</string>
+    <string name="status_listening">వింటున్నాను…</string>
+    <string name="status_planning">ప్రణాళిక చేస్తున్నాను…</string>
+    <string name="status_executing">పని చేస్తున్నాను…</string>
+    <string name="status_success">పూర్తయింది!</string>
+    <string name="status_error">ఏదో తప్పు జరిగింది</string>
+    <string name="status_blocked">మరిన్ని info అవసరం</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">శుభోదయం</string>
+    <string name="greeting_afternoon">శుభ మధ్యాహ్నం</string>
+    <string name="greeting_evening">శుభ సాయంత్రం</string>
+    <string name="greeting_night">శుభ రాత్రి</string>
+
+    <!-- History -->
+    <string name="history_title">చరిత్ర</string>
+    <string name="history_empty">ఇంకా పనులు లేవు</string>
+    <string name="history_filter_all">అన్నీ</string>
+    <string name="history_filter_today">ఈ రోజు</string>
+    <string name="history_filter_failed">విఫలమైన</string>
+    <string name="history_replay">మళ్ళీ చేయండి</string>
+
+    <!-- Settings -->
+    <string name="settings_title">సెట్టింగులు</string>
+    <string name="settings_language">భాష</string>
+    <string name="settings_api_key">API Key</string>
+    <string name="settings_voice">వాయిస్</string>
+    <string name="settings_india_pack">India Pack</string>
+    <string name="settings_check_updates">అప్‌డేట్‌లను తనిఖీ చేయండి</string>
+    <string name="settings_financial">ఆర్థిక</string>
+    <string name="settings_messages">సందేశాలు</string>
+    <string name="settings_about">గురించి</string>
+    <string name="settings_version">వర్షన్</string>
+    <string name="settings_mit_license">MIT License</string>
+    <string name="settings_github">GitHub</string>
+
+    <!-- Wake Word -->
+    <string name="wake_word_settings">Wake Word</string>
+    <string name="wake_word_hey_chotu">Hey Chotu</string>
+    <string name="wake_word_sensitivity">సున్నితత్వం</string>
+    <string name="wake_word_sensitivity_low">తక్కువ</string>
+    <string name="wake_word_sensitivity_medium">మధ్యమ</string>
+    <string name="wake_word_sensitivity_high">అధిక</string>
+    <string name="wake_word_test">పరీక్షించండి</string>
+    <string name="wake_word_testing">\"Hey Chotu\" అని చెప్పండి…</string>
+    <string name="wake_word_detected">Wake word కనుగొనబడింది!</string>
+    <string name="wake_word_not_detected">కనుగొనబడలేదు</string>
+    <string name="wake_word_download_models">మోడల్స్ డౌన్‌లోడ్ చేయండి</string>
+    <string name="wake_word_models_missing">కొన్ని wake word మోడల్స్ missing</string>
+
+    <!-- TTS / Voice -->
+    <string name="tts_settings">వాయిస్ సెట్టింగులు</string>
+    <string name="tts_provider">వాయిస్ provider</string>
+    <string name="tts_provider_sarvam">Sarvam AI</string>
+    <string name="tts_provider_google">Google TTS</string>
+    <string name="tts_provider_android">Android TTS</string>
+    <string name="tts_sarvam_api_key">Sarvam API Key</string>
+    <string name="tts_sarvam_api_key_hint">మీ Sarvam API key నమోదు చేయండి</string>
+    <string name="tts_voice">వాయిస్</string>
+    <string name="tts_language">భాష</string>
+    <string name="tts_test_voice">వాయిస్ పరీక్షించండి</string>
+    <string name="tts_test_text">నమస్కారం! నేను చోటు, మీ స్నేహపూర్వక సహాయకుడు.</string>
+
+    <!-- MCP Servers -->
+    <string name="mcp_settings">MCP Servers</string>
+    <string name="mcp_server_add">Server జోడించండి</string>
+    <string name="mcp_server_edit">Server సవరించండి</string>
+    <string name="mcp_server_delete">Server తొలగించండి</string>
+    <string name="mcp_server_name">Server పేరు</string>
+    <string name="mcp_server_url">Server URL</string>
+    <string name="mcp_server_api_key">API Key (ఐచ్ఛికం)</string>
+    <string name="mcp_server_test">కనెక్షన్ పరీక్షించండి</string>
+    <string name="mcp_server_connecting">కనెక్ట్ అవుతోంది…</string>
+    <string name="mcp_server_connected">కనెక్ట్ అయింది</string>
+    <string name="mcp_server_disconnected">డిస్‌కనెక్ట్ అయింది</string>
+    <string name="mcp_server_error">కనెక్షన్ లోపం</string>
+    <string name="mcp_server_empty">MCP Servers లేవు</string>
+    <string name="mcp_server_empty_desc">AIని toolsతో కనెక్ట్ చేయడానికి MCP server జోడించండి</string>
+    <string name="mcp_server_tools_count">%d tools</string>
+    <string name="mcp_server_enable">Server ప్రారంభించండి</string>
+    <string name="mcp_server_test_success">కనెక్షన్ విజయవంతమైంది</string>
+    <string name="mcp_server_test_failed">కనెక్షన్ విఫలమైంది</string>
+
+    <!-- Skills -->
+    <string name="skills_title">Skills</string>
+    <string name="skills_enabled">ప్రారంభించబడింది</string>
+    <string name="skills_disabled">నిలిపివేయబడింది</string>
+    <string name="skills_settings">Skill సెట్టింగులు</string>
+    <string name="skills_calculator">Calculator</string>
+    <string name="skills_reminder">Reminders</string>
+    <string name="skills_alarm">Alarms</string>
+    <string name="skills_contacts">Contacts</string>
+    <string name="skills_weather">Weather</string>
+
+    <!-- Macro Recording -->
+    <string name="macro_title">Macros</string>
+    <string name="macro_record">Macro రికార్డ్ చేయండి</string>
+    <string name="macro_recording">రికార్డ్ అవుతోంది…</string>
+    <string name="macro_stop">రికార్డింగ్ ఆపండి</string>
+    <string name="macro_save">సేవ్ చేయండి</string>
+    <string name="macro_discard">తొలగించండి</string>
+    <string name="macro_play">ఆడించండి</string>
+    <string name="macro_delete">తొలగించండి</string>
+    <string name="macro_name_hint">Macro పేరు</string>
+    <string name="macro_empty">Macro సేవ్ చేయబడలేదు</string>
+    <string name="macro_empty_desc">మీ పనులను ఆటోమేట్ చేయడానికి Macro రికార్డ్ చేయండి</string>
+    <string name="macro_recording_started">రికార్డింగ్ ప్రారంభమైంది</string>
+    <string name="macro_recording_stopped">రికార్డింగ్ ఆపబడింది</string>
+    <string name="macro_saved">Macro సేవ్ చేయబడింది</string>
+    <string name="macro_step_count">%d steps</string>
+
+    <!-- Languages -->
+    <string name="language_english">English (ఇంగ్లీష్)</string>
+    <string name="language_hindi">हिंदी (హిందీ)</string>
+    <string name="language_tamil">தமிழ் (తమిళం)</string>
+    <string name="language_telugu">తెలుగు</string>
+    <string name="language_bengali">বাংলা (బెంగాలీ)</string>
+
+    <!-- Permissions -->
+    <string name="permission_required">అనుమతి అవసరం</string>
+    <string name="permission_rationale">చోటువకు %s అనుమతి అవసరం పనుల్లో సహాయం చేయడానికి.</string>
+    <string name="permission_grant">అనుమతి ఇవ్వండి</string>
+    <string name="permission_denied">అనుమతి నిరాకరించబడింది</string>
+    <string name="permission_settings">సెట్టింగులను తెరవండి</string>
+
+    <!-- Errors -->
+    <string name="error_generic">ఏదో తప్పు జరిగింది</string>
+    <string name="error_network">Network లోపం। కనెక్షన్ తనిఖీ చేయండి।</string>
+    <string name="error_permission">అనుమతి నిరాకరించబడింది</string>
+    <string name="error_not_found">కనుగొనబడలేదు</string>
+    <string name="error_timeout">Request timeout అయింది</string>
+
+    <!-- Confirmation -->
+    <string name="confirm">నిర్ధారించండి</string>
+    <string name="cancel">రద్దు</string>
+    <string name="ok">సరే</string>
+    <string name="yes">అవును</string>
+    <string name="no">కాదు</string>
+    <string name="done">పూర్తయింది</string>
+
+    <!-- Safety Messages -->
+    <string name="safety_payment_screen">ఆగు — payment screen ఉంది। మీరే tap చేయండి।</string>
+    <string name="safety_confirmation_needed">ఇది ముఖ్యమైన చర్య — confirm చేయాలి।</string>
+    <string name="safety_sensitive_data">Sensitive data కనుగొనబడింది — ఈ step skip చేస్తున్నాను।</string>
+
+    <!-- Hotword Feature -->
+    <string name="feature_hotword_detection">Hotword Detection</string>
+    <string name="feature_hotword_detection_desc">\"Hey Chotu\" wake word</string>
+    <string name="feature_skill_packs">Skill Packs</string>
+    <string name="feature_skill_packs_desc">Plugin architecture</string>
+    <string name="feature_macro_recording">Macro Recording</string>
+    <string name="feature_macro_recording_desc">Task automation recording</string>
+    <string name="feature_ui_tree_awareness">UI Tree Awareness</string>
+    <string name="feature_ui_tree_awareness_desc">Screen parsing</string>
+
+    <!-- Coming Soon -->
+    <string name="coming_soon">త్వరలో వస్తుంది</string>
+    <string name="feature_disabled_message">ఈ feature భవిష్యత్తు అప్‌డేట్‌లో అందుబాటులో ఉంటుంది</string>
+</resources>

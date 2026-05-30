@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    English (US) locale strings
+    Created from base values/strings.xml per enhancement_plan
+    
+    This locale provides fallback English strings for devices
+    where the default locale is not Hindi or other Indian languages.
+-->
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Chotu</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_description">Chotu needs accessibility access to help you with tasks</string>
+    <string name="accessibility_service_description">Chotu needs accessibility access to help you with tasks</string>
+
+    <!-- Welcome / Onboarding -->
+    <string name="welcome_title">Namaste! I\'m Chotu</string>
+    <string name="welcome_subtitle">Your friendly assistant</string>
+    <string name="welcome_cta">Get Started</string>
+    
+    <string name="onboarding_choose_language">Choose your language</string>
+    <string name="onboarding_continue">Continue</string>
+    
+    <string name="onboarding_promise_title">One Promise</string>
+    <string name="onboarding_promise_subtitle">I only do what you ask. Nothing more.</string>
+    <string name="onboarding_promise_cta">I Understand</string>
+    
+    <string name="onboarding_set_assistant_title">Set Chotu as your assistant</string>
+    <string name="onboarding_set_assistant_cta">Open Settings</string>
+    <string name="onboarding_set_assistant_skip">Skip for now</string>
+    
+    <string name="onboarding_first_task_title">Try your first task</string>
+    <string name="onboarding_first_task_cta">Start Task</string>
+
+    <!-- Main Screen -->
+    <string name="input_placeholder">What should I do?</string>
+    <string name="voice_input">Voice input</string>
+    <string name="keyboard_input">Keyboard input</string>
+
+    <!-- Status Messages -->
+    <string name="status_idle">Ready to help</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_planning">Planning…</string>
+    <string name="status_executing">Working on it…</string>
+    <string name="status_success">Done!</string>
+    <string name="status_error">Something went wrong</string>
+    <string name="status_blocked">Need more info</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="greeting_night">Good night</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_empty">No tasks yet</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_today">Today</string>
+    <string name="history_filter_failed">Failed</string>
+    <string name="history_replay">Replay</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_api_key">API Key</string>
+    <string name="settings_voice">Voice</string>
+    <string name="settings_india_pack">India Pack</string>
+    <string name="settings_check_updates">Check for updates</string>
+    <string name="settings_financial">Financial</string>
+    <string name="settings_messages">Messages</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_mit_license">MIT License</string>
+    <string name="settings_github">GitHub</string>
+
+    <!-- Wake Word -->
+    <string name="wake_word_settings">Wake Word</string>
+    <string name="wake_word_hey_chotu">Hey Chotu</string>
+    <string name="wake_word_sensitivity">Sensitivity</string>
+    <string name="wake_word_sensitivity_low">Low</string>
+    <string name="wake_word_sensitivity_medium">Medium</string>
+    <string name="wake_word_sensitivity_high">High</string>
+    <string name="wake_word_test">Test wake word</string>
+    <string name="wake_word_testing">Say \"Hey Chotu\"…</string>
+    <string name="wake_word_detected">Wake word detected!</string>
+    <string name="wake_word_not_detected">Not detected</string>
+    <string name="wake_word_download_models">Download models</string>
+    <string name="wake_word_models_missing">Some wake word models are missing</string>
+
+    <!-- TTS / Voice -->
+    <string name="tts_settings">Voice Settings</string>
+    <string name="tts_provider">Voice Provider</string>
+    <string name="tts_provider_sarvam">Sarvam AI</string>
+    <string name="tts_provider_google">Google TTS</string>
+    <string name="tts_provider_android">Android TTS</string>
+    <string name="tts_sarvam_api_key">Sarvam API Key</string>
+    <string name="tts_sarvam_api_key_hint">Enter your Sarvam API key</string>
+    <string name="tts_voice">Voice</string>
+    <string name="tts_language">Language</string>
+    <string name="tts_test_voice">Test voice</string>
+    <string name="tts_test_text">Hello! I am Chotu, your friendly assistant.</string>
+
+    <!-- MCP Servers -->
+    <string name="mcp_settings">MCP Servers</string>
+    <string name="mcp_server_add">Add Server</string>
+    <string name="mcp_server_edit">Edit Server</string>
+    <string name="mcp_server_delete">Delete Server</string>
+    <string name="mcp_server_name">Server Name</string>
+    <string name="mcp_server_url">Server URL</string>
+    <string name="mcp_server_api_key">API Key (optional)</string>
+    <string name="mcp_server_test">Test Connection</string>
+    <string name="mcp_server_connecting">Connecting…</string>
+    <string name="mcp_server_connected">Connected</string>
+    <string name="mcp_server_disconnected">Disconnected</string>
+    <string name="mcp_server_error">Connection Error</string>
+    <string name="mcp_server_empty">No MCP Servers</string>
+    <string name="mcp_server_empty_desc">Add an MCP server to connect AI to tools</string>
+    <string name="mcp_server_tools_count">%d tools</string>
+    <string name="mcp_server_enable">Enable Server</string>
+    <string name="mcp_server_test_success">Connection successful</string>
+    <string name="mcp_server_test_failed">Connection failed</string>
+
+    <!-- Skills -->
+    <string name="skills_title">Skills</string>
+    <string name="skills_enabled">Enabled</string>
+    <string name="skills_disabled">Disabled</string>
+    <string name="skills_settings">Skill Settings</string>
+    <string name="skills_calculator">Calculator</string>
+    <string name="skills_reminder">Reminders</string>
+    <string name="skills_alarm">Alarms</string>
+    <string name="skills_contacts">Contacts</string>
+    <string name="skills_weather">Weather</string>
+
+    <!-- Macro Recording -->
+    <string name="macro_title">Macros</string>
+    <string name="macro_record">Record Macro</string>
+    <string name="macro_recording">Recording…</string>
+    <string name="macro_stop">Stop Recording</string>
+    <string name="macro_save">Save Macro</string>
+    <string name="macro_discard">Discard</string>
+    <string name="macro_play">Play</string>
+    <string name="macro_delete">Delete</string>
+    <string name="macro_name_hint">Macro name</string>
+    <string name="macro_empty">No macros saved</string>
+    <string name="macro_empty_desc">Record a macro to automate your tasks</string>
+    <string name="macro_recording_started">Started recording</string>
+    <string name="macro_recording_stopped">Recording stopped</string>
+    <string name="macro_saved">Macro saved</string>
+    <string name="macro_step_count">%d steps</string>
+    <string name="macro_voice_command_record">start recording macro</string>
+    <string name="macro_voice_command_stop">stop recording</string>
+    <string name="macro_voice_command_play">play macro %s</string>
+
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिंदी (Hindi)</string>
+    <string name="language_tamil">தமிழ் (Tamil)</string>
+    <string name="language_telugu">తెలుగు (Telugu)</string>
+    <string name="language_bengali">বাংলা (Bengali)</string>
+
+    <!-- Permissions -->
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_rationale">Chotu needs %s to help you with tasks.</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_denied">Permission denied</string>
+    <string name="permission_settings">Open Settings</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_permission">Permission denied</string>
+    <string name="error_not_found">Not found</string>
+    <string name="error_timeout">Request timed out</string>
+
+    <!-- Confirmation -->
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="done">Done</string>
+
+    <!-- Safety Messages -->
+    <string name="safety_payment_screen">Ruk ja — payment screen hai. Tu khud tap kar.</string>
+    <string name="safety_confirmation_needed">Ye important action hai — confirm karna padega.</string>
+    <string name="safety_sensitive_data">Sensitive data detected — skipping this step.</string>
+
+    <!-- Hotword Feature -->
+    <string name="feature_hotword_detection">Hotword Detection</string>
+    <string name="feature_hotword_detection_desc">\"Hey Chotu\" wake word</string>
+    <string name="feature_skill_packs">Skill Packs</string>
+    <string name="feature_skill_packs_desc">Plugin architecture</string>
+    <string name="feature_macro_recording">Macro Recording</string>
+    <string name="feature_macro_recording_desc">Task automation recording</string>
+    <string name="feature_ui_tree_awareness">UI Tree Awareness</string>
+    <string name="feature_ui_tree_awareness_desc">Screen parsing</string>
+
+    <!-- Coming Soon -->
+    <string name="coming_soon">Coming Soon</string>
+    <string name="feature_disabled_message">This feature will be available in a future update</string>
+
+    <!-- MCP Feature -->
+    <string name="feature_mcp_servers">MCP Servers</string>
+    <string name="feature_mcp_servers_desc">Model Context Protocol for tool extensions</string>
+</resources>

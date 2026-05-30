@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">ছোটু</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_description">ছোটুকে কাজে সাহায্য করতে accessibility access প্রয়োজন</string>
+    <string name="accessibility_service_description">ছোটুকে কাজে সাহায্য করতে accessibility access প্রয়োজন</string>
+
+    <!-- Welcome / Onboarding -->
+    <string name="welcome_title">নমস্কার! আমি ছোটু</string>
+    <string name="welcome_subtitle">আপনার বন্ধুসুলভ সহায়ক</string>
+    <string name="welcome_cta">শুরু করুন</string>
+    
+    <string name="onboarding_choose_language">আপনার ভাষা বেছে নিন</string>
+    <string name="onboarding_continue">চালিয়ে যান</string>
+    
+    <string name="onboarding_promise_title">একটি প্রতিশ্রুতি</string>
+    <string name="onboarding_promise_subtitle">আমি শুধু যা বলবেন তাই করব। বেশি নয়।</string>
+    <string name="onboarding_promise_cta">আমি বুঝেছি</string>
+    
+    <string name="onboarding_set_assistant_title">ছোটুকে আপনার সহায়ক করুন</string>
+    <string name="onboarding_set_assistant_cta">সেটিংস খুলুন</string>
+    <string name="onboarding_set_assistant_skip">এখনই এড়িয়ে যান</string>
+    
+    <string name="onboarding_first_task_title">আপনার প্রথম কাজ চেষ্টা করুন</string>
+    <string name="onboarding_first_task_cta">কাজ শুরু করুন</string>
+
+    <!-- Main Screen -->
+    <string name="input_placeholder">আমাকে কি করতে হবে?</string>
+    <string name="voice_input">ভয়েস ইনপুট</string>
+    <string name="keyboard_input">কীবোর্ড ইনপুট</string>
+
+    <!-- Status Messages -->
+    <string name="status_idle">সাহায্য করতে প্রস্তুত</string>
+    <string name="status_listening">শুনছি…</string>
+    <string name="status_planning">পরিকল্পনা করছি…</string>
+    <string name="status_executing">কাজ করছি…</string>
+    <string name="status_success">হয়ে গেছে!</string>
+    <string name="status_error">কিছু ভুল হয়েছে</string>
+    <string name="status_blocked">আরও তথ্য দরকার</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">সুপ্রভাত</string>
+    <string name="greeting_afternoon">শুভ অপরাহ্ন</string>
+    <string name="greeting_evening">শুভ সন্ধ্যা</string>
+    <string name="greeting_night">শুভ রাত্রি</string>
+
+    <!-- History -->
+    <string name="history_title">ইতিহাস</string>
+    <string name="history_empty">এখনো কোনো কাজ নেই</string>
+    <string name="history_filter_all">সব</string>
+    <string name="history_filter_today">আজ</string>
+    <string name="history_filter_failed">ব্যর্থ</string>
+    <string name="history_replay">পুনরায় চালান</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_api_key">API Key</string>
+    <string name="settings_voice">ভয়েস</string>
+    <string name="settings_india_pack">India Pack</string>
+    <string name="settings_check_updates">আপডেট দেখুন</string>
+    <string name="settings_financial">আর্থিক</string>
+    <string name="settings_messages">বার্তা</string>
+    <string name="settings_about">সম্পর্কে</string>
+    <string name="settings_version">সংস্করণ</string>
+    <string name="settings_mit_license">MIT License</string>
+    <string name="settings_github">GitHub</string>
+
+    <!-- Wake Word -->
+    <string name="wake_word_settings">Wake Word</string>
+    <string name="wake_word_hey_chotu">Hey Chotu</string>
+    <string name="wake_word_sensitivity">সংবেদনশীলতা</string>
+    <string name="wake_word_sensitivity_low">কম</string>
+    <string name="wake_word_sensitivity_medium">মাঝারি</string>
+    <string name="wake_word_sensitivity_high">বেশি</string>
+    <string name="wake_word_test">পরীক্ষা করুন</string>
+    <string name="wake_word_testing">\"Hey Chotu\" বলুন…</string>
+    <string name="wake_word_detected">Wake word পাওয়া গেছে!</string>
+    <string name="wake_word_not_detected">পাওয়া যায়নি</string>
+    <string name="wake_word_download_models">মডেল ডাউনলোড করুন</string>
+    <string name="wake_word_models_missing">কিছু wake word মডেল অনুপস্থিত</string>
+
+    <!-- TTS / Voice -->
+    <string name="tts_settings">ভয়েস সেটিংস</string>
+    <string name="tts_provider">ভয়েস প্রোভাইডার</string>
+    <string name="tts_provider_sarvam">Sarvam AI</string>
+    <string name="tts_provider_google">Google TTS</string>
+    <string name="tts_provider_android">Android TTS</string>
+    <string name="tts_sarvam_api_key">Sarvam API Key</string>
+    <string name="tts_sarvam_api_key_hint">আপনার Sarvam API key দিন</string>
+    <string name="tts_voice">ভয়েস</string>
+    <string name="tts_language">ভাষা</string>
+    <string name="tts_test_voice">ভয়েস পরীক্ষা করুন</string>
+    <string name="tts_test_text">নমস্কার! আমি ছোটু, আপনার বন্ধুসুলভ সহায়ক।</string>
+
+    <!-- MCP Servers -->
+    <string name="mcp_settings">MCP Servers</string>
+    <string name="mcp_server_add">Server যোগ করুন</string>
+    <string name="mcp_server_edit">Server সম্পাদনা করুন</string>
+    <string name="mcp_server_delete">Server মুছুন</string>
+    <string name="mcp_server_name">Server নাম</string>
+    <string name="mcp_server_url">Server URL</string>
+    <string name="mcp_server_api_key">API Key (ঐচ্ছিক)</string>
+    <string name="mcp_server_test">সংযোগ পরীক্ষা করুন</string>
+    <string name="mcp_server_connecting">সংযুক্ত হচ্ছে…</string>
+    <string name="mcp_server_connected">সংযুক্ত</string>
+    <string name="mcp_server_disconnected">সংযোগ বিচ্ছিন্ন</string>
+    <string name="mcp_server_error">সংযোগ ত্রুটি</string>
+    <string name="mcp_server_empty">MCP Servers নেই</string>
+    <string name="mcp_server_empty_desc">AI-কে tools-এর সাথে সংযুক্ত করতে MCP server যোগ করুন</string>
+    <string name="mcp_server_tools_count">%d tools</string>
+    <string name="mcp_server_enable">Server চালু করুন</string>
+    <string name="mcp_server_test_success">সংযোগ সফল</string>
+    <string name="mcp_server_test_failed">সংযোগ ব্যর্থ</string>
+
+    <!-- Skills -->
+    <string name="skills_title">Skills</string>
+    <string name="skills_enabled">সক্রিয়</string>
+    <string name="skills_disabled">নিষ্ক্রিয়</string>
+    <string name="skills_settings">Skill সেটিংস</string>
+    <string name="skills_calculator">Calculator</string>
+    <string name="skills_reminder">Reminders</string>
+    <string name="skills_alarm">Alarms</string>
+    <string name="skills_contacts">Contacts</string>
+    <string name="skills_weather">Weather</string>
+
+    <!-- Macro Recording -->
+    <string name="macro_title">Macros</string>
+    <string name="macro_record">Macro রেকর্ড করুন</string>
+    <string name="macro_recording">রেকর্ড হচ্ছে…</string>
+    <string name="macro_stop">রেকর্ডিং বন্ধ করুন</string>
+    <string name="macro_save">সেভ করুন</string>
+    <string name="macro_discard">বাতিল করুন</string>
+    <string name="macro_play">চালান</string>
+    <string name="macro_delete">মুছুন</string>
+    <string name="macro_name_hint">Macro নাম</string>
+    <string name="macro_empty">Macro সেভ হয়নি</string>
+    <string name="macro_empty_desc">আপনার কাজ অটোমেট করতে Macro রেকর্ড করুন</string>
+    <string name="macro_recording_started">রেকর্ডিং শুরু হয়েছে</string>
+    <string name="macro_recording_stopped">রেকর্ডিং বন্ধ হয়েছে</string>
+    <string name="macro_saved">Macro সেভ হয়েছে</string>
+    <string name="macro_step_count">%d steps</string>
+
+    <!-- Languages -->
+    <string name="language_english">English (ইংরেজি)</string>
+    <string name="language_hindi">हिंदी (হিন্দি)</string>
+    <string name="language_tamil">தமிழ் (তামিল)</string>
+    <string name="language_telugu">తెలుగు (তেলুগু)</string>
+    <string name="language_bengali">বাংলা</string>
+
+    <!-- Permissions -->
+    <string name="permission_required">অনুমতি প্রয়োজন</string>
+    <string name="permission_rationale">ছোটুকে কাজে সাহায্য করতে %s অনুমতি দরকার।</string>
+    <string name="permission_grant">অনুমতি দিন</string>
+    <string name="permission_denied">অনুমতি প্রত্যাখ্যান করা হয়েছে</string>
+    <string name="permission_settings">সেটিংস খুলুন</string>
+
+    <!-- Errors -->
+    <string name="error_generic">কিছু ভুল হয়েছে</string>
+    <string name="error_network">Network ত্রুটি। সংযোগ পরীক্ষা করুন।</string>
+    <string name="error_permission">অনুমতি প্রত্যাখ্যান করা হয়েছে</string>
+    <string name="error_not_found">পাওয়া যায়নি</string>
+    <string name="error_timeout">Request timeout হয়েছে</string>
+
+    <!-- Confirmation -->
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="yes">হ্যাঁ</string>
+    <string name="no">না</string>
+    <string name="done">হয়ে গেছে</string>
+
+    <!-- Safety Messages -->
+    <string name="safety_payment_screen">থামুন — payment screen আছে। আপনি নিজে tap করুন।</string>
+    <string name="safety_confirmation_needed">এটি গুরুত্বপূর্ণ কাজ — confirm করতে হবে।</string>
+    <string name="safety_sensitive_data">Sensitive data পাওয়া গেছে — এই step skip করছি।</string>
+
+    <!-- Hotword Feature -->
+    <string name="feature_hotword_detection">Hotword Detection</string>
+    <string name="feature_hotword_detection_desc">\"Hey Chotu\" wake word</string>
+    <string name="feature_skill_packs">Skill Packs</string>
+    <string name="feature_skill_packs_desc">Plugin architecture</string>
+    <string name="feature_macro_recording">Macro Recording</string>
+    <string name="feature_macro_recording_desc">Task automation recording</string>
+    <string name="feature_ui_tree_awareness">UI Tree Awareness</string>
+    <string name="feature_ui_tree_awareness_desc">Screen parsing</string>
+
+    <!-- Coming Soon -->
+    <string name="coming_soon">শীঘ্রই আসছে</string>
+    <string name="feature_disabled_message">এই feature ভবিষ্যতের আপডেটে পাওয়া যাবে</string>
+</resources>
