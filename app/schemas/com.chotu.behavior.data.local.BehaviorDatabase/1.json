@@ -1,0 +1,871 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "17be63f61ae2447ee39eb1be93d4ebf2",
+    "entities": [
+      {
+        "tableName": "abstracted_events",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `eventType` TEXT NOT NULL, `timestamp` INTEGER NOT NULL, `sourcePackageHash` TEXT NOT NULL, `sourceNameEncrypted` TEXT NOT NULL, `dayOfWeek` INTEGER NOT NULL, `timeSlot` TEXT NOT NULL, `relativeDayIndex` INTEGER NOT NULL, `locationType` TEXT NOT NULL, `previousSourcePackageHash` TEXT, `appCategory` TEXT NOT NULL, `isUserInitiated` INTEGER NOT NULL, `expiresAt` INTEGER NOT NULL, `createdAt` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "eventType",
+            "columnName": "eventType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timestamp",
+            "columnName": "timestamp",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourcePackageHash",
+            "columnName": "sourcePackageHash",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceNameEncrypted",
+            "columnName": "sourceNameEncrypted",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dayOfWeek",
+            "columnName": "dayOfWeek",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timeSlot",
+            "columnName": "timeSlot",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "relativeDayIndex",
+            "columnName": "relativeDayIndex",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "locationType",
+            "columnName": "locationType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "previousSourcePackageHash",
+            "columnName": "previousSourcePackageHash",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "appCategory",
+            "columnName": "appCategory",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isUserInitiated",
+            "columnName": "isUserInitiated",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "expiresAt",
+            "columnName": "expiresAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_abstracted_events_timestamp",
+            "unique": false,
+            "columnNames": [
+              "timestamp"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_abstracted_events_timestamp` ON `${TABLE_NAME}` (`timestamp`)"
+          },
+          {
+            "name": "index_abstracted_events_expiresAt",
+            "unique": false,
+            "columnNames": [
+              "expiresAt"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_abstracted_events_expiresAt` ON `${TABLE_NAME}` (`expiresAt`)"
+          },
+          {
+            "name": "index_abstracted_events_sourcePackageHash",
+            "unique": false,
+            "columnNames": [
+              "sourcePackageHash"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_abstracted_events_sourcePackageHash` ON `${TABLE_NAME}` (`sourcePackageHash`)"
+          },
+          {
+            "name": "index_abstracted_events_timeSlot",
+            "unique": false,
+            "columnNames": [
+              "timeSlot"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_abstracted_events_timeSlot` ON `${TABLE_NAME}` (`timeSlot`)"
+          }
+        ],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "patterns",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `patternType` TEXT NOT NULL, `confidenceRaw` REAL NOT NULL, `timeSlot` TEXT, `dayOfWeekMask` INTEGER NOT NULL, `averageTime` TEXT, `timeStdDevMinutes` INTEGER, `circularConfidence` REAL, `eventSequence` TEXT NOT NULL, `sequenceLength` INTEGER NOT NULL, `support` INTEGER NOT NULL, `supportThreshold` INTEGER NOT NULL, `clusterId` TEXT, `centroidHash` TEXT, `distanceToCentroid` REAL, `featureImportance` TEXT NOT NULL, `involvedPackageHashes` TEXT NOT NULL, `involvedAppCategories` TEXT NOT NULL, `firstSeenAt` INTEGER NOT NULL, `lastSeenAt` INTEGER NOT NULL, `observationCount` INTEGER NOT NULL, `decayFactor` REAL NOT NULL, `status` TEXT NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "patternType",
+            "columnName": "patternType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confidenceRaw",
+            "columnName": "confidenceRaw",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timeSlot",
+            "columnName": "timeSlot",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "dayOfWeekMask",
+            "columnName": "dayOfWeekMask",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "averageTime",
+            "columnName": "averageTime",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "timeStdDevMinutes",
+            "columnName": "timeStdDevMinutes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "circularConfidence",
+            "columnName": "circularConfidence",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "eventSequence",
+            "columnName": "eventSequence",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sequenceLength",
+            "columnName": "sequenceLength",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "support",
+            "columnName": "support",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "supportThreshold",
+            "columnName": "supportThreshold",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "clusterId",
+            "columnName": "clusterId",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "centroidHash",
+            "columnName": "centroidHash",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "distanceToCentroid",
+            "columnName": "distanceToCentroid",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "featureImportance",
+            "columnName": "featureImportance",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "involvedPackageHashes",
+            "columnName": "involvedPackageHashes",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "involvedAppCategories",
+            "columnName": "involvedAppCategories",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "firstSeenAt",
+            "columnName": "firstSeenAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastSeenAt",
+            "columnName": "lastSeenAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "observationCount",
+            "columnName": "observationCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "decayFactor",
+            "columnName": "decayFactor",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "status",
+            "columnName": "status",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_patterns_patternType",
+            "unique": false,
+            "columnNames": [
+              "patternType"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_patterns_patternType` ON `${TABLE_NAME}` (`patternType`)"
+          },
+          {
+            "name": "index_patterns_status",
+            "unique": false,
+            "columnNames": [
+              "status"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_patterns_status` ON `${TABLE_NAME}` (`status`)"
+          },
+          {
+            "name": "index_patterns_confidenceRaw",
+            "unique": false,
+            "columnNames": [
+              "confidenceRaw"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_patterns_confidenceRaw` ON `${TABLE_NAME}` (`confidenceRaw`)"
+          },
+          {
+            "name": "index_patterns_lastSeenAt",
+            "unique": false,
+            "columnNames": [
+              "lastSeenAt"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_patterns_lastSeenAt` ON `${TABLE_NAME}` (`lastSeenAt`)"
+          }
+        ],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "habits",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `sourcePatternId` TEXT NOT NULL, `patternType` TEXT NOT NULL, `typicalTime` TEXT NOT NULL, `timeConfidence` REAL NOT NULL, `dayOfWeekMask` INTEGER NOT NULL, `actionType` TEXT NOT NULL, `targetPackageHash` TEXT, `targetAppName` TEXT, `targetAppCategory` TEXT, `voiceCommand` TEXT, `automationSequence` TEXT, `confidenceRaw` REAL NOT NULL, `confidenceBayesian` REAL NOT NULL, `confidencePrior` REAL NOT NULL, `confidenceAlpha` INTEGER NOT NULL, `confidenceBeta` INTEGER NOT NULL, `confidenceEffectiveSampleSize` INTEGER NOT NULL, `confidenceLevel` TEXT NOT NULL, `promotionTimestamp` INTEGER NOT NULL, `lastTriggeredAt` INTEGER, `triggerCount` INTEGER NOT NULL, `acceptanceCount` INTEGER NOT NULL, `rejectionCount` INTEGER NOT NULL, `weight` REAL NOT NULL, `weightLastUpdated` INTEGER NOT NULL, `currentDecayFactor` REAL NOT NULL, `decayHalfLifeDays` INTEGER NOT NULL, `isExplicitlyLearned` INTEGER NOT NULL, `userAnnotations` TEXT NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourcePatternId",
+            "columnName": "sourcePatternId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "patternType",
+            "columnName": "patternType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "typicalTime",
+            "columnName": "typicalTime",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timeConfidence",
+            "columnName": "timeConfidence",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dayOfWeekMask",
+            "columnName": "dayOfWeekMask",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "actionType",
+            "columnName": "actionType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetPackageHash",
+            "columnName": "targetPackageHash",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "targetAppName",
+            "columnName": "targetAppName",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "targetAppCategory",
+            "columnName": "targetAppCategory",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "voiceCommand",
+            "columnName": "voiceCommand",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "automationSequence",
+            "columnName": "automationSequence",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "confidenceRaw",
+            "columnName": "confidenceRaw",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confidenceBayesian",
+            "columnName": "confidenceBayesian",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confidencePrior",
+            "columnName": "confidencePrior",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confidenceAlpha",
+            "columnName": "confidenceAlpha",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confidenceBeta",
+            "columnName": "confidenceBeta",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confidenceEffectiveSampleSize",
+            "columnName": "confidenceEffectiveSampleSize",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confidenceLevel",
+            "columnName": "confidenceLevel",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "promotionTimestamp",
+            "columnName": "promotionTimestamp",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastTriggeredAt",
+            "columnName": "lastTriggeredAt",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "triggerCount",
+            "columnName": "triggerCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "acceptanceCount",
+            "columnName": "acceptanceCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rejectionCount",
+            "columnName": "rejectionCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "weight",
+            "columnName": "weight",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "weightLastUpdated",
+            "columnName": "weightLastUpdated",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "currentDecayFactor",
+            "columnName": "currentDecayFactor",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "decayHalfLifeDays",
+            "columnName": "decayHalfLifeDays",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isExplicitlyLearned",
+            "columnName": "isExplicitlyLearned",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "userAnnotations",
+            "columnName": "userAnnotations",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_habits_sourcePatternId",
+            "unique": false,
+            "columnNames": [
+              "sourcePatternId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_habits_sourcePatternId` ON `${TABLE_NAME}` (`sourcePatternId`)"
+          },
+          {
+            "name": "index_habits_patternType",
+            "unique": false,
+            "columnNames": [
+              "patternType"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_habits_patternType` ON `${TABLE_NAME}` (`patternType`)"
+          },
+          {
+            "name": "index_habits_typicalTime",
+            "unique": false,
+            "columnNames": [
+              "typicalTime"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_habits_typicalTime` ON `${TABLE_NAME}` (`typicalTime`)"
+          },
+          {
+            "name": "index_habits_dayOfWeekMask",
+            "unique": false,
+            "columnNames": [
+              "dayOfWeekMask"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_habits_dayOfWeekMask` ON `${TABLE_NAME}` (`dayOfWeekMask`)"
+          }
+        ],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "sequences",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `stepsJson` TEXT NOT NULL, `chainLength` INTEGER NOT NULL, `firstStepHash` TEXT NOT NULL, `support` INTEGER NOT NULL, `confidence` REAL NOT NULL, `firstSeenAt` INTEGER NOT NULL, `lastSeenAt` INTEGER NOT NULL, `isBidirectional` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "stepsJson",
+            "columnName": "stepsJson",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chainLength",
+            "columnName": "chainLength",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "firstStepHash",
+            "columnName": "firstStepHash",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "support",
+            "columnName": "support",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confidence",
+            "columnName": "confidence",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "firstSeenAt",
+            "columnName": "firstSeenAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastSeenAt",
+            "columnName": "lastSeenAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isBidirectional",
+            "columnName": "isBidirectional",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_sequences_firstStepHash",
+            "unique": false,
+            "columnNames": [
+              "firstStepHash"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_sequences_firstStepHash` ON `${TABLE_NAME}` (`firstStepHash`)"
+          },
+          {
+            "name": "index_sequences_chainLength",
+            "unique": false,
+            "columnNames": [
+              "chainLength"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_sequences_chainLength` ON `${TABLE_NAME}` (`chainLength`)"
+          },
+          {
+            "name": "index_sequences_lastSeenAt",
+            "unique": false,
+            "columnNames": [
+              "lastSeenAt"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_sequences_lastSeenAt` ON `${TABLE_NAME}` (`lastSeenAt`)"
+          }
+        ],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "profiles",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `userId` TEXT NOT NULL, `encryptedDisplayName` TEXT, `primaryLanguage` TEXT NOT NULL, `wakeTime` TEXT NOT NULL, `sleepTime` TEXT NOT NULL, `habitsJson` TEXT NOT NULL, `sequencesJson` TEXT NOT NULL, `appUsageRankingsJson` TEXT NOT NULL, `timeSlotPreferencesJson` TEXT NOT NULL, `contextWeightsJson` TEXT NOT NULL, `explorationRate` REAL NOT NULL, `lastWeightUpdate` INTEGER NOT NULL, `clusterModelPath` TEXT, `knnModelPath` TEXT, `consentBehaviorTracking` INTEGER NOT NULL, `consentLearningAcceptances` INTEGER NOT NULL, `consentLearningRejections` INTEGER NOT NULL, `consentLocationPredictions` INTEGER NOT NULL, `consentAppUsage` INTEGER NOT NULL, `consentNotificationPatterns` INTEGER NOT NULL, `consentGivenAt` INTEGER, `lastConsentUpdate` INTEGER, `consentVersion` INTEGER NOT NULL, `dataExportRequestedAt` INTEGER, `dataDeletionRequestedAt` INTEGER, `pendingDeletionAt` INTEGER, `profileCreatedAt` INTEGER NOT NULL, `lastUpdated` INTEGER NOT NULL, `observationDays` INTEGER NOT NULL, `totalEventsProcessed` INTEGER NOT NULL, `habitCount` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "userId",
+            "columnName": "userId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "encryptedDisplayName",
+            "columnName": "encryptedDisplayName",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "primaryLanguage",
+            "columnName": "primaryLanguage",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "wakeTime",
+            "columnName": "wakeTime",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sleepTime",
+            "columnName": "sleepTime",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "habitsJson",
+            "columnName": "habitsJson",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sequencesJson",
+            "columnName": "sequencesJson",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "appUsageRankingsJson",
+            "columnName": "appUsageRankingsJson",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timeSlotPreferencesJson",
+            "columnName": "timeSlotPreferencesJson",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "contextWeightsJson",
+            "columnName": "contextWeightsJson",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "explorationRate",
+            "columnName": "explorationRate",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastWeightUpdate",
+            "columnName": "lastWeightUpdate",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "clusterModelPath",
+            "columnName": "clusterModelPath",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "knnModelPath",
+            "columnName": "knnModelPath",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "consentBehaviorTracking",
+            "columnName": "consentBehaviorTracking",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "consentLearningAcceptances",
+            "columnName": "consentLearningAcceptances",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "consentLearningRejections",
+            "columnName": "consentLearningRejections",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "consentLocationPredictions",
+            "columnName": "consentLocationPredictions",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "consentAppUsage",
+            "columnName": "consentAppUsage",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "consentNotificationPatterns",
+            "columnName": "consentNotificationPatterns",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "consentGivenAt",
+            "columnName": "consentGivenAt",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "lastConsentUpdate",
+            "columnName": "lastConsentUpdate",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "consentVersion",
+            "columnName": "consentVersion",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dataExportRequestedAt",
+            "columnName": "dataExportRequestedAt",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "dataDeletionRequestedAt",
+            "columnName": "dataDeletionRequestedAt",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "pendingDeletionAt",
+            "columnName": "pendingDeletionAt",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "profileCreatedAt",
+            "columnName": "profileCreatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastUpdated",
+            "columnName": "lastUpdated",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "observationDays",
+            "columnName": "observationDays",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "totalEventsProcessed",
+            "columnName": "totalEventsProcessed",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "habitCount",
+            "columnName": "habitCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      }
+    ],
+    "views": [],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '17be63f61ae2447ee39eb1be93d4ebf2')"
+    ]
+  }
+}
